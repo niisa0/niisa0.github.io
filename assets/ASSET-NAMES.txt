@@ -1,0 +1,29 @@
+Put your final images in this folder using these exact filenames:
+
+profile.jpg
+Nisa-Tek-Resume.pdf
+
+business-cover.png
+retention-cover.png
+web-change-cover.png
+ecommerce-cover.png
+
+business-overview.png
+business-performance.png
+business-insights.png
+business-reporting.png
+
+retention-overview.png
+retention-risk.png
+retention-driver.png
+retention-insights.png
+
+web-terminal.png
+web-monitored-pages.png
+web-change-history.png
+
+ecommerce-terminal.png
+ecommerce-json.png
+ecommerce-csv.png
+
+Email and Customer Retention Live Demo links are already configured in the site code.
