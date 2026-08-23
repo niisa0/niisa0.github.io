@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Global Job Intelligence is a cloud-powered platform for automated job-data pipelines, market analytics, salary intelligence, and source-health monitoring.">
+  <title>Global Job Intelligence | Nisa Tek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="navbar case-nav">
+    <a class="logo" href="../index.html">NT.</a>
+    <nav aria-label="Primary navigation">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <p class="eyebrow light">CASE STUDY · DATA PIPELINES &amp; MARKET INTELLIGENCE</p>
+      <h1>Global Job Intelligence</h1>
+      <p>A cloud-powered job market intelligence platform that continuously transforms fragmented listings from global APIs and company career boards into structured, reliable, and decision-ready market signals.</p>
+      <div class="case-actions">
+        <a class="button primary" href="https://global-job-intelligence.streamlit.app/" target="_blank" rel="noopener">Live Dashboard ↗</a>
+        <a class="button ghost" href="https://github.com/niisa0/global-job-intelligence" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="case-layout">
+        <h2>Turning fragmented job listings into reliable market intelligence.</h2>
+        <div class="case-copy">
+          <p>Job market data is distributed across independent platforms, company career pages, and applicant tracking systems. Each source uses different formats, classifications, salary structures, and publishing conventions, making consistent analysis difficult without a shared data model.</p>
+          <p>Global Job Intelligence brings these sources into one continuously operating system. It collects listings from six job-market sources and 60 company boards, standardizes the records, identifies duplicate opportunities, and stores the resulting data in PostgreSQL for analysis and reporting.</p>
+          <p>The result is a unified view of hiring activity that supports market exploration, salary analysis, opportunity discovery, and operational monitoring from a single interface.</p>
+        </div>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><span>Data coverage</span><strong>6 sources · 60 boards</strong></div>
+        <div class="fact"><span>Automation</span><strong>Daily cloud pipeline</strong></div>
+        <div class="fact"><span>Infrastructure</span><strong>PostgreSQL · Neon</strong></div>
+      </div>
+    </section>
+
+    <section class="case-section alt">
+      <div class="case-layout">
+        <h2>A complete data pipeline built for consistency and scale.</h2>
+        <div class="case-copy">
+          <p>Each source is handled through an independent collection and processing workflow because APIs and applicant tracking systems return different data structures. Raw records are validated, transformed, and passed through a shared normalization layer before being stored.</p>
+          <p>The platform standardizes employment types, seniority levels, categories, company names, locations, timezone restrictions, and salary fields. This creates a consistent analytical foundation while preserving the original source information for traceability.</p>
+          <p>Two complementary identity systems protect data quality. Source-level identifiers prevent the same record from being inserted repeatedly, while cross-source fingerprints identify opportunities that appear on multiple platforms. Duplicate source records remain available for provenance, but market metrics can represent them as one unique opportunity.</p>
+          <p>A failure in one source is recorded independently, allowing the remaining pipelines to continue operating. Every execution is logged with its status, record volume, duration, inactive listings, and error details.</p>
+          <ul>
+            <li>Multi-source API and company-board ingestion</li>
+            <li>Source-specific validation and processing</li>
+            <li>Shared data normalization and cross-source deduplication</li>
+            <li>PostgreSQL database workflows</li>
+            <li>Automated daily cloud execution</li>
+            <li>Pipeline audit and source-health monitoring</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="case-layout">
+        <h2>Market analysis designed around trustworthy comparisons.</h2>
+        <div class="case-copy">
+          <p>The dashboard converts the normalized database into a clear view of hiring demand, company activity, remote-work availability, seniority distribution, job categories, and salary transparency.</p>
+          <p>The Opportunity Matrix compares job demand, remote-job share, and salary coverage across categories, helping users identify areas where market activity and accessibility intersect.</p>
+          <p>Salary Intelligence protects analytical integrity by keeping incompatible currencies and salary periods separate. Annual, monthly, and hourly compensation values are not combined as if they represented the same unit, reducing the risk of misleading comparisons.</p>
+          <p>The Job Explorer provides a searchable and filterable view of deduplicated opportunities. Users can investigate individual listings, review source provenance, compare each opportunity with its wider market context, open the original application page, and export the filtered selection as CSV or JSON.</p>
+          <ul>
+            <li>Active, new, and closed opportunity tracking</li>
+            <li>Hiring-company and category demand analysis</li>
+            <li>Remote-work and seniority distribution</li>
+            <li>Opportunity Matrix and Salary Intelligence</li>
+            <li>Searchable Job Explorer with structured exports</li>
+            <li>Daily and weekly market trends</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section alt">
+      <div class="case-layout">
+        <h2>Operational visibility for a continuously running data product.</h2>
+        <div class="case-copy">
+          <p>Job listings change over time, so the platform tracks more than the latest available records. Each opportunity includes first-seen, last-seen, and active-status information, making it possible to distinguish current inventory from closed opportunities and observe market movement over time.</p>
+          <p>Daily market snapshots preserve active jobs, new and closed opportunities, hiring companies, remote-work share, and salary transparency. These snapshots support historical comparisons as the dataset continues to grow.</p>
+          <p>The Data Health workspace provides visibility into source freshness, pipeline outcomes, fetched volumes, inactive records, execution duration, and failure messages. This makes data reliability part of the product rather than an invisible background process.</p>
+          <p>GitHub Actions runs the complete pipeline on a daily schedule. The processed data is stored in a Neon-hosted PostgreSQL database, and the Streamlit dashboard reads from the same cloud environment to present current market intelligence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section case-gallery-section">
+      <div class="case-layout">
+        <h2>One product, from market overview to data health.</h2>
+        <div class="case-copy">
+          <p>The interface brings market signals, opportunity-level exploration, salary context, and operational reliability into a consistent five-page dashboard.</p>
+          <p><strong>Technology stack:</strong> Python · Pandas · PostgreSQL · Neon · Psycopg · Streamlit · Plotly · Requests · Pytest · GitHub Actions</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure class="shot wide">
+          <img src="../assets/global-job-overview.png" alt="Global Job Intelligence overview with market KPIs and activity signals">
+          <figcaption><strong>Market Overview</strong><span>A live view of market size, hiring momentum, company activity, remote-work share, salary transparency, and cloud-data freshness.</span></figcaption>
+        </figure>
+        <figure class="shot wide">
+          <img src="../assets/global-job-market-intelligence.png" alt="Global Job Intelligence market intelligence dashboard and Opportunity Matrix">
+          <figcaption><strong>Market Intelligence &amp; Opportunity Matrix</strong><span>Category demand, remote-job accessibility, salary coverage, hiring companies, and seniority distribution in one analytical workspace.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/global-job-explorer.png" alt="Global Job Intelligence searchable Job Explorer">
+          <figcaption><strong>Job Explorer</strong><span>Searchable, deduplicated opportunities with advanced filters, source provenance, market context, and structured exports.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/global-job-data-health.png" alt="Global Job Intelligence pipeline and source health monitoring">
+          <figcaption><strong>Data Health</strong><span>Pipeline reliability, source freshness, fetched volumes, inactive records, execution history, and error monitoring.</span></figcaption>
+        </figure>
+      </div>
+
+      <a class="back-link" href="../index.html#projects">← Back to projects</a>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>
