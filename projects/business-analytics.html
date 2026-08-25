@@ -1,1 +1,85 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Business Analytics & Reporting | Nisa Tek</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"></head><body><header class="navbar case-nav"><a class="logo" href="../index.html">NT.</a><nav><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav></header><main><section class="case-hero"><p class="eyebrow light">CASE STUDY · BUSINESS ANALYTICS</p><h1>Business Analytics & Reporting Platform</h1><p>An end-to-end analytics platform that transforms raw, multi-dimensional sales data into interactive dashboards, automated insights, and downloadable reports.</p><div class="case-actions"><a class="button primary" href="https://business-analytics-platform.streamlit.app/" target="_blank" rel="noopener">Live Demo ↗</a><a class="button ghost" href="https://github.com/niisa0/business-analytics-platform" target="_blank" rel="noopener">GitHub ↗</a></div></section><section class="case-section"><div class="case-layout"><h2>From raw sales data to decision-ready reporting.</h2><div class="case-copy"><p>The platform combines data cleaning and quality checks with KPI tracking, profitability and regional analysis, interactive filtering, automated insights, and downloadable CSV/Excel reports.</p><p>The goal was to build a reusable reporting workflow rather than a collection of isolated charts.</p></div></div><div class="facts"><div class="fact"><span>Input</span><strong>2,022 rows</strong></div><div class="fact"><span>Cleaned</span><strong>1,990 rows</strong></div><div class="fact"><span>Stack</span><strong>Python · Streamlit</strong></div></div><div class="gallery"><figure class="shot wide"><img src="../assets/business-overview.png" alt="Business analytics executive overview"></figure><figure class="shot"><img src="../assets/business-performance.png" alt="Business performance breakdown"></figure><figure class="shot"><img src="../assets/business-insights.png" alt="Automated business insights"></figure><figure class="shot wide"><img src="../assets/business-reporting.png" alt="Data quality and report export section"></figure></div><a class="back-link" href="../index.html#projects">← Back to projects</a></section></main><script src="../script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Business Analytics & Reporting Platform transforms raw sales data into interactive analysis, automated insights, and downloadable reports.">
+  <title>Business Analytics & Reporting | Nisa Tek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="navbar case-nav">
+    <a class="logo" href="../index.html">NT.</a>
+    <nav aria-label="Primary navigation"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="case-hero">
+      <p class="eyebrow light">CASE STUDY · BUSINESS ANALYTICS &amp; REPORTING</p>
+      <h1>Business Analytics &amp; Reporting Platform</h1>
+      <p>An end-to-end analytics workspace that turns raw, multi-dimensional sales data into consistent KPIs, interactive performance analysis, automated insights, and decision-ready reports.</p>
+      <div class="case-actions"><a class="button primary" href="https://business-analytics-platform.streamlit.app/" target="_blank" rel="noopener">Live Dashboard ↗</a><a class="button ghost" href="https://github.com/niisa0/business-analytics-platform" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </section>
+    <section class="case-section">
+      <div class="case-layout">
+        <h2>From inconsistent sales records to a reliable reporting workflow.</h2>
+        <div class="case-copy">
+          <p>Operational sales files often contain duplicated transactions, invalid dates, missing financial values, and inconsistent categories. Without a shared cleaning and calculation process, every report can produce a different version of performance.</p>
+          <p>This platform combines data preparation, KPI calculation, interactive filtering, analysis, and export generation in one reusable workflow. Raw records are cleaned once, business metrics are calculated consistently, and every dashboard view responds to the same active filters.</p>
+          <p>The result is not a collection of isolated charts, but a reporting system designed to move from raw data to a clear business view with less manual work.</p>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="fact"><span>Raw input</span><strong>2,022 rows</strong></div>
+        <div class="fact"><span>Analysis-ready</span><strong>1,990 rows</strong></div>
+        <div class="fact"><span>Reporting</span><strong>CSV · Excel</strong></div>
+      </div>
+    </section>
+    <section class="case-section alt">
+      <div class="case-layout">
+        <h2>A modular analytics pipeline built around data quality.</h2>
+        <div class="case-copy">
+          <p>The application separates loading, cleaning, filtering, analytics, visualization, insight generation, data-quality checks, and report creation into focused modules. This keeps calculations reusable and makes the workflow easier to maintain and extend.</p>
+          <p>Duplicate rows and invalid dates are identified before analysis. Missing unit prices and costs are filled using product-level median values, while missing categorical fields remain visible as <strong>Unknown</strong> instead of being silently discarded.</p>
+          <ul>
+            <li>Automated data cleaning and validation</li>
+            <li>Consistent revenue, profit, order, AOV, and margin calculations</li>
+            <li>Date, region, category, and customer-segment filters</li>
+            <li>Reusable analytics and visualization modules</li>
+            <li>Data-quality summaries for transparent reporting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="case-section">
+      <div class="case-layout">
+        <h2>Interactive analysis that stays connected to the active business context.</h2>
+        <div class="case-copy">
+          <p>Every KPI, chart, and generated insight updates when the user changes the dashboard filters. This makes it possible to move from a company-wide overview into a specific date range, region, category, or customer segment without rebuilding the report.</p>
+          <p>The platform compares revenue and profit over time, surfaces category and regional performance, identifies leading products, and explores the relationship between revenue and profitability.</p>
+          <p>Automated insights summarize the strongest region, category, product, and overall margin for the selected data. Filtered results can then be downloaded as CSV or as a formatted five-sheet Excel report containing an executive summary, KPIs, product performance, regional analysis, and row-level data.</p>
+        </div>
+      </div>
+    </section>
+    <section class="case-section alt case-gallery-section">
+      <div class="case-layout">
+        <h2>One workflow, from executive overview to exportable reporting.</h2>
+        <div class="case-copy">
+          <p>The interface connects performance monitoring, deeper analysis, automated interpretation, and report generation in a consistent analytics experience.</p>
+          <p><strong>Technology stack:</strong> Python · Pandas · Streamlit · Plotly · OpenPyXL</p>
+        </div>
+      </div>
+      <div class="gallery">
+        <figure class="shot wide"><img src="../assets/business-overview.png" alt="Business analytics executive overview"><figcaption><strong>Executive Overview</strong><span>Filter-aware revenue, profit, order, average order value, and margin KPIs provide an immediate view of current business performance.</span></figcaption></figure>
+        <figure class="shot"><img src="../assets/business-performance.png" alt="Business performance analysis"><figcaption><strong>Performance Analysis</strong><span>Trend, category, regional, and product-level views reveal where revenue and profitability are being generated.</span></figcaption></figure>
+        <figure class="shot"><img src="../assets/business-insights.png" alt="Automated business insights"><figcaption><strong>Automated Insights</strong><span>Dynamic summaries translate the filtered dataset into concise findings about leading regions, categories, products, and profit margin.</span></figcaption></figure>
+        <figure class="shot wide"><img src="../assets/business-reporting.png" alt="Data quality and report export workspace"><figcaption><strong>Data Quality &amp; Reporting</strong><span>Cleaning outcomes remain visible, while CSV and formatted multi-sheet Excel exports preserve the active dashboard context.</span></figcaption></figure>
+      </div>
+      <a class="back-link" href="../index.html#projects">← Back to projects</a>
+    </section>
+  </main>
+  <script src="../script.js"></script>
+</body>
+</html>

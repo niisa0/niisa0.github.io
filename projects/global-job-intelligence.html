@@ -54,7 +54,7 @@
         <h2>A complete data pipeline built for consistency and scale.</h2>
         <div class="case-copy">
           <p>Each source is handled through an independent collection and processing workflow because APIs and applicant tracking systems return different data structures. Raw records are validated, transformed, and passed through a shared normalization layer before being stored.</p>
-          <p>The platform standardizes employment types, seniority levels, categories, company names, locations, timezone restrictions, and salary fields. This creates a consistent analytical foundation while preserving the original source information for traceability.</p>
+          <p>The platform standardizes employment types, seniority levels, company names, locations, timezone restrictions, and salary fields. A canonical parent-and-child category hierarchy maps inconsistent source labels into a shared taxonomy, creating reliable category filters and comparisons while preserving original source information for traceability.</p>
           <p>Two complementary identity systems protect data quality. Source-level identifiers prevent the same record from being inserted repeatedly, while cross-source fingerprints identify opportunities that appear on multiple platforms. Duplicate source records remain available for provenance, but market metrics can represent them as one unique opportunity.</p>
           <p>A failure in one source is recorded independently, allowing the remaining pipelines to continue operating. Every execution is logged with its status, record volume, duration, inactive listings, and error details.</p>
           <ul>
@@ -64,6 +64,7 @@
             <li>PostgreSQL database workflows</li>
             <li>Automated daily cloud execution</li>
             <li>Pipeline audit and source-health monitoring</li>
+            <li>93 automated tests covering collection, processing, persistence, analytics, and dashboard behavior</li>
           </ul>
         </div>
       </div>
@@ -76,13 +77,13 @@
           <p>The dashboard converts the normalized database into a clear view of hiring demand, company activity, remote-work availability, seniority distribution, job categories, and salary transparency.</p>
           <p>The Opportunity Matrix compares job demand, remote-job share, and salary coverage across categories, helping users identify areas where market activity and accessibility intersect.</p>
           <p>Salary Intelligence protects analytical integrity by keeping incompatible currencies and salary periods separate. Annual, monthly, and hourly compensation values are not combined as if they represented the same unit, reducing the risk of misleading comparisons.</p>
-          <p>The Job Explorer provides a searchable and filterable view of deduplicated opportunities. Users can investigate individual listings, review source provenance, compare each opportunity with its wider market context, open the original application page, and export the filtered selection as CSV or JSON.</p>
+          <p>The Job Explorer provides a searchable and filterable view of deduplicated opportunities. Parent and child category filters work alongside location, remote status, seniority, employment type, salary, source, and keyword controls. Users can investigate individual listings, review source provenance, compare each opportunity with its wider market context, open the original application page, and export the filtered selection as CSV or JSON.</p>
           <ul>
             <li>Active, new, and closed opportunity tracking</li>
             <li>Hiring-company and category demand analysis</li>
             <li>Remote-work and seniority distribution</li>
             <li>Opportunity Matrix and Salary Intelligence</li>
-            <li>Searchable Job Explorer with structured exports</li>
+            <li>Searchable Job Explorer with hierarchical category filters and structured exports</li>
             <li>Daily and weekly market trends</li>
           </ul>
         </div>
@@ -105,7 +106,7 @@
       <div class="case-layout">
         <h2>One product, from market overview to data health.</h2>
         <div class="case-copy">
-          <p>The interface brings market signals, opportunity-level exploration, salary context, and operational reliability into a consistent five-page dashboard.</p>
+          <p>The interface brings market signals, hierarchical category exploration, opportunity-level filtering, salary context, and operational reliability into a consistent five-page dashboard. The platform is protected by 93 automated tests across the data and presentation layers.</p>
           <p><strong>Technology stack:</strong> Python · Pandas · PostgreSQL · Neon · Psycopg · Streamlit · Plotly · Requests · Pytest · GitHub Actions</p>
         </div>
       </div>
@@ -117,11 +118,11 @@
         </figure>
         <figure class="shot wide">
           <img src="../assets/global-job-market-intelligence.png" alt="Global Job Intelligence market intelligence dashboard and Opportunity Matrix">
-          <figcaption><strong>Market Intelligence &amp; Opportunity Matrix</strong><span>Category demand, remote-job accessibility, salary coverage, hiring companies, and seniority distribution in one analytical workspace.</span></figcaption>
+          <figcaption><strong>Market Intelligence &amp; Opportunity Matrix</strong><span>Canonical parent-and-child categories support consistent demand, remote-accessibility, salary-coverage, company, and seniority comparisons.</span></figcaption>
         </figure>
         <figure class="shot">
           <img src="../assets/global-job-explorer.png" alt="Global Job Intelligence searchable Job Explorer">
-          <figcaption><strong>Job Explorer</strong><span>Searchable, deduplicated opportunities with advanced filters, source provenance, market context, and structured exports.</span></figcaption>
+          <figcaption><strong>Job Explorer</strong><span>Searchable, deduplicated opportunities with parent and child category filters, source provenance, market context, and structured exports.</span></figcaption>
         </figure>
         <figure class="shot">
           <img src="../assets/global-job-data-health.png" alt="Global Job Intelligence pipeline and source health monitoring">

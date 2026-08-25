@@ -1,1 +1,53 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer Retention Intelligence | Nisa Tek</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"></head><body><header class="navbar case-nav"><a class="logo" href="../index.html">NT.</a><nav><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav></header><main><section class="case-hero"><p class="eyebrow light">CASE STUDY · CUSTOMER ANALYTICS</p><h1>Customer Retention Intelligence</h1><p>An interactive customer analytics dashboard designed to uncover churn patterns, identify higher-risk customer segments, and make retention behavior easier to understand.</p><div class="case-actions"><a class="button primary" href="https://nisa-retention-intelligence.streamlit.app/" target="_blank" rel="noopener">Live Demo ↗</a><a class="button ghost" href="https://github.com/niisa0/customer-retention-intelligence" target="_blank" rel="noopener">GitHub ↗</a></div></section><section class="case-section"><div class="case-layout"><h2>Making churn patterns visible and actionable.</h2><div class="case-copy"><p>The analysis explores how contract type, tenure, internet service, and support usage relate to churn, combining KPI tracking, segmentation, risk analysis, driver exploration, and interactive filtering across 7,043 customer records.</p><p>The dashboard keeps observed patterns separate from causal claims and supports deeper investigation through interactive views.</p></div></div><div class="facts"><div class="fact"><span>Customers</span><strong>7,043</strong></div><div class="fact"><span>Churned</span><strong>1,869</strong></div><div class="fact"><span>Churn rate</span><strong>26.54%</strong></div></div><div class="gallery"><figure class="shot wide"><img src="../assets/retention-overview.png" alt="Customer retention dashboard overview"></figure><figure class="shot"><img src="../assets/retention-risk.png" alt="Churn risk matrix and reasons"></figure><figure class="shot"><img src="../assets/retention-driver.png" alt="Churn driver explorer"></figure><figure class="shot wide"><img src="../assets/retention-insights.png" alt="Retention intelligence and financial impact"></figure></div><a class="back-link" href="../index.html#projects">← Back to projects</a></section></main><script src="../script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Customer Retention Intelligence turns telecom customer data into interactive churn, risk, driver, and financial-impact analysis.">
+  <title>Customer Retention Intelligence | Nisa Tek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="navbar case-nav"><a class="logo" href="../index.html">NT.</a><nav aria-label="Primary navigation"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav></header>
+  <main>
+    <section class="case-hero">
+      <p class="eyebrow light">CASE STUDY · CUSTOMER &amp; RETENTION ANALYTICS</p>
+      <h1>Customer Retention Intelligence</h1>
+      <p>An interactive customer intelligence platform that makes churn patterns, high-impact segments, reported reasons, potential drivers, and financial exposure easier to investigate and act on.</p>
+      <div class="case-actions"><a class="button primary" href="https://nisa-retention-intelligence.streamlit.app/" target="_blank" rel="noopener">Live Dashboard ↗</a><a class="button ghost" href="https://github.com/niisa0/customer-retention-intelligence" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </section>
+    <section class="case-section">
+      <div class="case-layout"><h2>Turning customer records into a clearer view of retention risk.</h2><div class="case-copy">
+        <p>A company-wide churn rate shows the size of a retention problem, but it does not reveal which customers are most exposed, which segments create the greatest impact, or what patterns deserve deeper investigation.</p>
+        <p>This project transforms 7,043 telecom customer records into a layered retention analysis. It connects top-level KPIs with contract and tenure segmentation, reported churn reasons, an interactive driver explorer, priority segments, and financial indicators.</p>
+        <p>The dashboard keeps observed associations separate from causal claims, providing decision support without presenting descriptive patterns as predictive guarantees.</p>
+      </div></div>
+      <div class="facts"><div class="fact"><span>Customers</span><strong>7,043</strong></div><div class="fact"><span>Churned</span><strong>1,869</strong></div><div class="fact"><span>Churn rate</span><strong>26.54%</strong></div></div>
+    </section>
+    <section class="case-section alt">
+      <div class="case-layout"><h2>Segmentation designed to show both rate and business impact.</h2><div class="case-copy">
+        <p>Contract type and customer tenure are combined in a risk matrix so high churn rates can be evaluated alongside the number of affected customers. This avoids prioritizing a small segment only because its percentage appears high.</p>
+        <p>The 0–6 month, month-to-month segment recorded a 57.1% churn rate and 780 churned customers, making it the strongest observed priority segment in the dataset. Reported churn reasons add customer context, with competitor device offerings appearing most frequently.</p>
+        <ul><li>Contract and tenure-based segmentation</li><li>Risk matrix combining churn rate and customer volume</li><li>Reported churn-reason analysis</li><li>Priority-segment identification</li><li>Filter-aware customer and churn KPIs</li></ul>
+      </div></div>
+    </section>
+    <section class="case-section">
+      <div class="case-layout"><h2>Behavioral context without overstating what the data proves.</h2><div class="case-copy">
+        <p>The Driver Explorer lets users compare observed churn rates across internet type, premium technical support, online security, payment method, and customer offers. These views help surface relationships worth investigating while clearly avoiding causal interpretation.</p>
+        <p>Missing values are handled according to their business meaning. Internet attributes remain distinct for customers without internet service, phone attributes reflect customers without phone service, non-churned customers are not assigned artificial churn reasons, and missing offer values are represented as <strong>No Offer</strong>.</p>
+        <p>Filtered customer data can be exported as CSV or Excel, allowing the analysis to continue beyond the dashboard while preserving the selected segment.</p>
+      </div></div>
+    </section>
+    <section class="case-section alt case-gallery-section">
+      <div class="case-layout"><h2>From overall churn to segment-level retention intelligence.</h2><div class="case-copy"><p>Four connected views move from current performance into risk concentration, potential drivers, and decision-oriented retention summaries.</p><p><strong>Technology stack:</strong> Python · Pandas · Streamlit · Plotly · OpenPyXL</p></div></div>
+      <div class="gallery">
+        <figure class="shot wide"><img src="../assets/retention-overview.png" alt="Customer retention dashboard overview"><figcaption><strong>Retention Overview</strong><span>Customer, churn, and tenure KPIs establish the current retention picture and respond to contract and tenure filters.</span></figcaption></figure>
+        <figure class="shot"><img src="../assets/retention-risk.png" alt="Churn risk matrix and reported reasons"><figcaption><strong>Churn Risk Analysis</strong><span>A contract-by-tenure matrix combines churn rate with customer volume, while reported reasons add direct customer context.</span></figcaption></figure>
+        <figure class="shot"><img src="../assets/retention-driver.png" alt="Interactive churn driver explorer"><figcaption><strong>Driver Explorer</strong><span>Interactive factor analysis helps users inspect observed churn relationships across service, support, payment, and offer dimensions.</span></figcaption></figure>
+        <figure class="shot wide"><img src="../assets/retention-insights.png" alt="Retention intelligence and financial impact"><figcaption><strong>Retention Intelligence</strong><span>Priority segments, leading reported reasons, financial exposure, and export tools translate analysis into a practical decision-support view.</span></figcaption></figure>
+      </div><a class="back-link" href="../index.html#projects">← Back to projects</a>
+    </section>
+  </main><script src="../script.js"></script>
+</body>
+</html>

@@ -1,132 +1,50 @@
-```html
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Web Change Monitor tracks selected elements across static and JavaScript-rendered pages and records a persistent change history.">
   <title>Web Change Monitor | Nisa Tek</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css">
 </head>
-
 <body>
-
-<header class="navbar case-nav">
-  <a class="logo" href="../index.html">NT.</a>
-
-  <nav>
-    <a href="../index.html#projects">Projects</a>
-    <a href="../index.html#services">Services</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-
-  <section class="case-hero">
-    <p class="eyebrow light">CASE STUDY · AUTOMATION</p>
-
-    <h1>Web Change Monitor</h1>
-
-    <p>
-      A Python-based web monitoring system built to track important changes across web pages without repetitive manual checks. It combines traditional HTTP requests with Playwright to handle both static and JavaScript-rendered content, while keeping a persistent record of monitored pages and their data.
-    </p>
-
-    <div class="case-actions">
-      <a
-        class="button primary"
-        href="https://github.com/niisa0/web-change-monitor"
-        target="_blank"
-        rel="noopener"
-      >
-        GitHub ↗
-      </a>
-    </div>
-  </section>
-
-
-  <section class="case-section">
-
-    <div class="case-layout">
-
-      <h2>
-        Turning repetitive web checks into an automated monitoring workflow.
-      </h2>
-
-      <div class="case-copy">
-
-        <p>
-          The monitor can follow specific elements on a page using CSS selectors, making it possible to track exactly the information that matters instead of comparing entire pages. It uses Requests for straightforward pages and Playwright when content is rendered dynamically through JavaScript.
-        </p>
-
-        <p>
-          Each monitored page is stored in SQLite so the system can keep track of what is being monitored and preserve the data between runs. A CLI provides a simple workflow for adding pages, checking their current state, reviewing results, and managing existing monitors.
-        </p>
-
-      </div>
-
-    </div>
-
-
-    <div class="facts">
-
-      <div class="fact">
-        <span>Monitoring</span>
-        <strong>CSS selectors</strong>
-      </div>
-
-      <div class="fact">
-        <span>Browser automation</span>
-        <strong>Playwright</strong>
-      </div>
-
-      <div class="fact">
-        <span>Storage</span>
-        <strong>SQLite</strong>
-      </div>
-
-    </div>
-
-
-    <div class="gallery">
-
-      <figure class="shot wide">
-        <img
-          src="../assets/monitor-terminal.png"
-          alt="Web Change Monitor CLI monitoring output"
-        >
-      </figure>
-
-      <figure class="shot">
-        <img
-          src="../assets/monitor-terminal2.png"
-          alt="Web Change Monitor terminal output"
-        >
-      </figure>
-
-      <figure class="shot">
-        <img
-          src="../assets/monitored-pages.png"
-          alt="Web Change Monitor monitored pages"
-        >
-      </figure>
-
-    </div>
-
-
-    <a class="back-link" href="../index.html#projects">
-      ← Back to projects
-    </a>
-
-  </section>
-
-</main>
-
-<script src="../script.js"></script>
-
+  <header class="navbar case-nav"><a class="logo" href="../index.html">NT.</a><nav aria-label="Primary navigation"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav></header>
+  <main>
+    <section class="case-hero">
+      <p class="eyebrow light">CASE STUDY · AUTOMATION &amp; WEB MONITORING</p><h1>Web Change Monitor</h1>
+      <p>A configurable Python monitoring system that follows selected web-page elements, supports both static and JavaScript-rendered content, and preserves a searchable record of detected changes.</p>
+      <div class="case-actions"><a class="button primary" href="https://github.com/niisa0/web-change-monitor" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </section>
+    <section class="case-section">
+      <div class="case-layout"><h2>Replacing repetitive page checks with a focused monitoring workflow.</h2><div class="case-copy">
+        <p>Important information may be buried inside pages that change without notice. Manually revisiting those pages is repetitive, and comparing complete page snapshots creates noise when only one price, status, headline, or availability field matters.</p>
+        <p>Web Change Monitor tracks a specific page element through its CSS selector. Each monitor stores its page, selector, rendering method, latest value, and change history so future checks can focus on the exact information that matters.</p>
+        <p>The result is a reusable command-line workflow for registering targets, checking current values, detecting updates, reviewing history, and managing monitored pages.</p>
+      </div></div>
+      <div class="facts"><div class="fact"><span>Targeting</span><strong>CSS selectors</strong></div><div class="fact"><span>Rendering</span><strong>Static · JavaScript</strong></div><div class="fact"><span>Storage</span><strong>SQLite history</strong></div></div>
+    </section>
+    <section class="case-section alt">
+      <div class="case-layout"><h2>Two collection paths for different kinds of web content.</h2><div class="case-copy">
+        <p>Requests and Beautiful Soup provide a lightweight path for server-rendered pages. When a target value appears only after JavaScript execution, Playwright opens a real browser context and waits for the selected element.</p>
+        <p>URLs and CSS selectors are validated before a monitor is saved. Connection failures, invalid inputs, and missing elements are handled without corrupting stored monitoring data.</p>
+        <ul><li>Requests and Beautiful Soup for static pages</li><li>Playwright for JavaScript-rendered pages</li><li>Pre-save URL and selector validation</li><li>Persistent monitor configuration in SQLite</li><li>Structured activity and error logging</li></ul>
+      </div></div>
+    </section>
+    <section class="case-section">
+      <div class="case-layout"><h2>Change detection with persistent context and traceability.</h2><div class="case-copy">
+        <p>During each check, the current element value is compared with the latest stored value. When a difference is detected, both the previous and new values are written to the history table before the current state is updated.</p>
+        <p>This creates an auditable record rather than a temporary alert. Users can list active monitors, inspect results, review changes over time, and delete targets by ID through the CLI.</p>
+        <p>The project also documents practical limitations: some sites block automated access, page structure changes can invalidate selectors, and every monitoring use case must respect the target site’s terms and robots rules.</p>
+      </div></div>
+    </section>
+    <section class="case-section alt case-gallery-section">
+      <div class="case-layout"><h2>From monitor setup to recorded change history.</h2><div class="case-copy"><p>The demonstration follows the complete lifecycle: saved targets, automated checks, and persistent records showing exactly what changed.</p><p><strong>Technology stack:</strong> Python · Requests · Beautiful Soup · Playwright · SQLite · Logging</p></div></div>
+      <div class="gallery">
+        <figure class="shot wide"><img src="../assets/web-monitored-pages.png" alt="List of configured monitored pages"><figcaption><strong>Monitor Registry</strong><span>Saved page names, URLs, selectors, rendering methods, and latest values create a persistent view of every active target.</span></figcaption></figure>
+        <figure class="shot"><img src="../assets/web-terminal.png" alt="Web monitoring check in the terminal"><figcaption><strong>Automated Checks</strong><span>The CLI validates and retrieves each selected element through the appropriate static or browser-based collection path.</span></figcaption></figure>
+        <figure class="shot"><img src="../assets/web-change-history.png" alt="Recorded web content change history"><figcaption><strong>Change History</strong><span>Old and new values are stored with their monitoring context, creating a traceable record instead of a one-time notification.</span></figcaption></figure>
+      </div><a class="back-link" href="../index.html#projects">← Back to projects</a>
+    </section>
+  </main><script src="../script.js"></script>
 </body>
 </html>
-```
